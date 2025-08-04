@@ -1,0 +1,16 @@
+
+import React from 'react';
+import './Section.css';
+
+const WhyArvyaxSection = () => (
+  <section className="section light">
+    <h2>Why Arvyax?</h2>
+    <ul>
+      <li>🌿 Inspired by nature</li>
+      <li>📱 Tech-powered wellness</li>
+      <li>🧘 Smart yoga mats & AI tracking</li>
+    </ul>
+  </section>
+);
+
+export default WhyArvyaxSection;
